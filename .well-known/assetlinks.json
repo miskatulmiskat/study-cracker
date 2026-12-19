@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.netlify.studycracker.twa",
+    "sha256_cert_fingerprints": ["3A:36:35:D8:A2:1E:3C:04:06:88:0E:B0:AF:27:97:2F:01:CE:4D:1D:A4:CE:96:ED:55:61:D0:92:5C:76:A9:ED"]
+  }
+}]

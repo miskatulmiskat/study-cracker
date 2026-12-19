@@ -1,0 +1,53 @@
+{
+  "additionalTrustedOrigins": [],
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "backgroundColor": "#000000",
+  "display": "standalone",
+  "displayOverride": [],
+  "enableNotifications": true,
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {
+    "firstRunFlag": {
+      "enabled": true,
+      "queryParameterName": "first_run"
+    },
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "fingerprints": [],
+  "generatorApp": "bubblewrap-cli",
+  "host": "studycracker.netlify.app",
+  "iconUrl": "https://studycracker.netlify.app/icons/icon-512-v2.png",
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "launcherName": "Study Cracker",
+  "maskableIconUrl": "https://studycracker.netlify.app/icons/icon-maskable-512-v2.png",
+  "minSdkVersion": 24,
+  "name": "Study Cracker",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#00000000",
+  "navigationDividerColorDark": "#000000",
+  "orientation": "default",
+  "packageId": "app.netlify.studycracker.twa",
+  "shortcuts": [],
+  "signingKey": {
+    "alias": "android",
+    "path": "./android.keystore"
+  },
+  "splashScreenFadeOutDuration": 300,
+  "startUrl": "/",
+  "themeColor": "#000000",
+  "themeColorDark": "#000000",
+  "webManifestUrl": "https://studycracker.netlify.app/manifest.webmanifest"
+}

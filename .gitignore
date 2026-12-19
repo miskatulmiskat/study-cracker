@@ -1,0 +1,28 @@
+# Signing keys — NEVER commit these
+*.keystore
+*.jks
+android.keystore
+keystore-password.txt
+KEYSTORE-PASSWORD.txt
+
+# Bubblewrap / Android build outputs
+app/
+gradle/
+.gradle/
+build/
+*.apk
+*.aab
+app-release-signed.apk
+app-release-bundle.aab
+manifest-checksum.json
+manifest-checksum.txt
+gradlew
+gradlew.bat
+build.gradle
+settings.gradle
+gradle.properties
+local.properties
+
+# Misc
+node_modules/
+.DS_Store
